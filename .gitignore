@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Env
+.venv/
+venv/
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Frontend (se userai npm)
+node_modules/
+dist/
+build/
